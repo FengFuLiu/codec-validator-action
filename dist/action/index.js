@@ -27710,7 +27710,7 @@ exports.bacnet_units_def = [
     { unit_type_id: 65, unit: 'Degree-days-Celsius', unit_type: 'UNITS_DEGREE_DAYS_CELSIUS' },
     { unit_type_id: 66, unit: 'Degree-days-Fahrenheit', unit_type: 'UNITS_DEGREE_DAYS_FAHRENHEIT' },
     { unit_type_id: 120, unit: 'ΔT°F', unit_type: 'UNITS_DELTA_DEGREES_FAHRENHEIT' },
-    { unit_type_id: 121, unit: 'K', unit_type: 'UNITS_DELTA_DEGREES_KELVIN' },
+    { unit_type_id: 121, unit: 'ΔK', unit_type: 'UNITS_DELTA_DEGREES_KELVIN' },
     { unit_type_id: 181, unit: 'K/h', unit_type: 'UNITS_DEGREES_KELVIN_PER_HOUR' },
     { unit_type_id: 182, unit: 'K/min', unit_type: 'UNITS_DEGREES_KELVIN_PER_MINUTE' },
     { unit_type_id: 67, unit: 'a', unit_type: 'UNITS_YEARS' },
